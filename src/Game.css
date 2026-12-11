@@ -1,168 +1,27 @@
-.game-screen {
-  width: 100vw;
-  height: 100vh;
-  background-color: #000;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-}
-
-/* Moldura externa do monitor */
-.monitor-frame {
-  width: 85%;
-  max-width: 900px;
-  height: 70%;
-  background-color: #333; /* Cor do plástico do monitor */
-  border: 12px solid #222;
-  border-radius: 15px;
-  padding: 15px; /* Espaço entre a moldura e o vidro */
-  display: flex;
-}
-
-/* O ecrã fictício (Onde o jogo acontece) */
-.game-world {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  background-color: #000000; /* O teu cinza escolhido */
-  overflow: hidden;
-  border: 2px solid #000;
-}
-
-/* A Linha do Chão: 25% acima do final do game-world */
-.ground-line {
-  position: absolute;
-  bottom: 25%; 
-  width: 100%;
-  height: 3px;
-  background-color: #ffffff; /* Linha preta sobre fundo cinza */
-}
-
-:root {
-  --pixel-size: 4px; 
-  --char-color: #ffffff; /* Boneco Branco */
-  --bg-color: #000000;   /* Fundo Preto */
-}
-
-.game-world {
-  position: relative;
-  width: 100%;
-  height: 100%;
-  background-color: var(--bg-color);
-  overflow: hidden;
-  border: 2px solid #333;
-}
-
-.character {
-  position: absolute;
-  /* Subimos a div para que as sombras (corpo) fiquem acima da linha */
-  bottom: calc(25% + (var(--pixel-size) * 8)); 
-  left: 50px;
-  width: var(--pixel-size);
-  height: var(--pixel-size);
-  background-color: transparent;
-  z-index: 100;
-  animation: humanWalk 0.6s steps(1) infinite;
-}
-
-/* Única definição da animação usando a variável de cor */
-@keyframes humanWalk {
-  0%, 100% {
-    box-shadow: 
-      calc(var(--pixel-size) * 2) 0 var(--char-color), calc(var(--pixel-size) * 3) 0 var(--char-color), calc(var(--pixel-size) * 4) 0 var(--char-color),
-      calc(var(--pixel-size) * 1) var(--pixel-size) var(--char-color), calc(var(--pixel-size) * 2) var(--pixel-size) var(--char-color), calc(var(--pixel-size) * 3) var(--pixel-size) var(--char-color), calc(var(--pixel-size) * 4) var(--pixel-size) var(--char-color), calc(var(--pixel-size) * 5) var(--pixel-size) var(--char-color),
-      calc(var(--pixel-size) * 2) calc(var(--pixel-size) * 2) var(--char-color), calc(var(--pixel-size) * 3) calc(var(--pixel-size) * 2) var(--char-color), calc(var(--pixel-size) * 4) calc(var(--pixel-size) * 2) var(--char-color),
-      calc(var(--pixel-size) * 3) calc(var(--pixel-size) * 3) var(--char-color),
-      calc(var(--pixel-size) * 2) calc(var(--pixel-size) * 4) var(--char-color), calc(var(--pixel-size) * 3) calc(var(--pixel-size) * 4) var(--char-color), calc(var(--pixel-size) * 4) calc(var(--pixel-size) * 4) var(--char-color),
-      calc(var(--pixel-size) * 1) calc(var(--pixel-size) * 5) var(--char-color), calc(var(--pixel-size) * 2) calc(var(--pixel-size) * 5) var(--char-color), calc(var(--pixel-size) * 3) calc(var(--pixel-size) * 5) var(--char-color), calc(var(--pixel-size) * 4) calc(var(--pixel-size) * 5) var(--char-color), calc(var(--pixel-size) * 5) calc(var(--pixel-size) * 5) var(--char-color),
-      calc(var(--pixel-size) * 2) calc(var(--pixel-size) * 6) var(--char-color), calc(var(--pixel-size) * 4) calc(var(--pixel-size) * 6) var(--char-color),
-      calc(var(--pixel-size) * 2) calc(var(--pixel-size) * 7) var(--char-color), calc(var(--pixel-size) * 4) calc(var(--pixel-size) * 7) var(--char-color);
-  }
-  50% {
-    box-shadow: 
-      calc(var(--pixel-size) * 2) 0 var(--char-color), calc(var(--pixel-size) * 3) 0 var(--char-color), calc(var(--pixel-size) * 4) 0 var(--char-color),
-      calc(var(--pixel-size) * 1) var(--pixel-size) var(--char-color), calc(var(--pixel-size) * 2) var(--pixel-size) var(--char-color), calc(var(--pixel-size) * 3) var(--pixel-size) var(--char-color), calc(var(--pixel-size) * 4) var(--pixel-size) var(--char-color), calc(var(--pixel-size) * 5) var(--pixel-size) var(--char-color),
-      calc(var(--pixel-size) * 2) calc(var(--pixel-size) * 2) var(--char-color), calc(var(--pixel-size) * 3) calc(var(--pixel-size) * 2) var(--char-color), calc(var(--pixel-size) * 4) calc(var(--pixel-size) * 2) var(--char-color),
-      calc(var(--pixel-size) * 3) calc(var(--pixel-size) * 3) var(--char-color),
-      calc(var(--pixel-size) * 2) calc(var(--pixel-size) * 4) var(--char-color), calc(var(--pixel-size) * 3) calc(var(--pixel-size) * 4) var(--char-color), calc(var(--pixel-size) * 4) calc(var(--pixel-size) * 4) var(--char-color),
-      calc(var(--pixel-size) * 1) calc(var(--pixel-size) * 5) var(--char-color), calc(var(--pixel-size) * 2) calc(var(--pixel-size) * 5) var(--char-color), calc(var(--pixel-size) * 3) calc(var(--pixel-size) * 5) var(--char-color), calc(var(--pixel-size) * 4) calc(var(--pixel-size) * 5) var(--char-color), calc(var(--pixel-size) * 5) calc(var(--pixel-size) * 5) var(--char-color),
-      calc(var(--pixel-size) * 1) calc(var(--pixel-size) * 6) var(--char-color), calc(var(--pixel-size) * 5) calc(var(--pixel-size) * 6) var(--char-color),
-      calc(var(--pixel-size) * 1) calc(var(--pixel-size) * 7) var(--char-color), calc(var(--pixel-size) * 5) calc(var(--pixel-size) * 7) var(--char-color);
-  }
-}
-/* O Sol / Lua */
-.celestial-body {
-  position: absolute;
-  top: 40px;
-  left: 60px;
-  width: 50px;
-  height: 50px;
-  background-color: var(--char-color);
-  border-radius: 50%; /* Círculo perfeito */
-  box-shadow: 0 0 15px var(--char-color); /* Brilho suave */
-  z-index: 1;
-}
-
-/* Contentor para itens de fundo */
-/* Base para os grupos */
-.bg-group {
-  position: absolute;
-  bottom: 25%;
-  display: flex;
-  align-items: flex-end; /* Alinha tudo à linha do chão */
-  z-index: 5;
-  opacity: 0.6;
-  animation: moveBackground 10s linear infinite;
-}
-
-/* --- GRUPO 1: BOSQUE --- */
-.forest-group {
-  left: 110%;
-  gap: -10px; /* Árvores ligeiramente sobrepostas para parecer um bosque */
-}
-
-/* --- GRUPO 2: MONTANHA E ÁRVORE ISOLADA --- */
-.mountain-island {
-  left: 110%;
-  animation-delay: 7.5s; /* Metade do tempo da animação para dar espaço */
-  gap: 150px; /* O "espaço" que pediste entre a montanha e a árvore */
-}
-
-/* --- ESTILOS DAS ÁRVORES --- */
-.tree-container {
+.monitor {
   display: flex;
   flex-direction: column;
   align-items: center;
-  transform-origin: bottom; /* Garante que a escala cresce a partir da base */
-  margin-right: 15px;       /* Dá um pequeno espaço horizontal entre elas */
 }
 
-.tree-top {
-  width: 0; height: 0;
-  border-left: 15px solid transparent;
-  border-right: 15px solid transparent;
-  border-bottom: 30px solid var(--char-color);
+.monitor-screen {
+  position: relative;
+  width: 100%;
+  border-radius: 16px;
+  border: 1px solid #3a2552;
+  box-shadow: 0 24px 60px rgba(196, 59, 140, 0.18);
+  overflow: hidden;
 }
 
-.tree-trunk {
-  width: 6px; height: 12px;
-  background-color: var(--char-color);
+.game-canvas {
+  display: block;
+  width: 100%;
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
 }
 
-/* Variações de Tamanho */
-.size-sm { transform: scale(0.7); }
-.size-md { transform: scale(1); }
-.size-lg { transform: scale(1.4); }
-
-/* Montanha (Ajuste de tamanho para o novo grupo) */
-.mountain {
-  width: 0; height: 0;
-  border-left: 70px solid transparent;
-  border-right: 70px solid transparent;
-  border-bottom: 100px solid var(--char-color);
-}
-
-@keyframes moveBackground {
-  from { left: 110%; }
-  to { left: -800px; } /* Valor maior para garantir que o grupo todo sai do ecrã */
+@media (max-width: 480px) {
+  .monitor-screen { border-radius: 12px; }
 }

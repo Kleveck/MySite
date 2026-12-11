@@ -23,7 +23,7 @@ const projects = [
     name: 'Azeitona Assistant',
     tags: ['React', 'Tailwind', 'Firebase', 'Claude API', 'Vitest'],
     ai: true,
-    repo: null,
+    repo: 'https://github.com/Kleveck/AzeitonaAssistant',
   },
   {
     id: 'cityfix',
@@ -35,7 +35,7 @@ const projects = [
     id: 'chicotada',
     name: 'Chicotada 2026',
     tags: ['React', 'Node.js', 'Express', 'Socket.IO'],
-    repo: null,
+    repo: 'https://github.com/Kleveck/Chicotada2026',
   },
   {
     id: 'optimization',

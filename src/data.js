@@ -29,7 +29,7 @@ const projects = [
     id: 'cityfix',
     name: 'CityFix',
     tags: ['Kotlin', 'Jetpack Compose', 'Firebase', 'Google Maps'],
-    repo: null,
+    repo: 'https://github.com/Kleveck/CityFix',
   },
   {
     id: 'chicotada',

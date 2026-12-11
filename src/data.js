@@ -8,6 +8,8 @@ export const links = {
   cv: '', // e.g. '/Marco_Marcelo_CV.pdf' placed in /public (left empty = hidden)
 };
 
+// Only links to github.com/Kleveck. Leave repo as null until the project is copied there;
+// the card then shows "code coming soon" instead of a link.
 const projects = [
   {
     id: 'leafmind',
@@ -17,10 +19,23 @@ const projects = [
     repo: null,
   },
   {
+    id: 'azeitona',
+    name: 'Azeitona Assistant',
+    tags: ['React', 'Tailwind', 'Firebase', 'Claude API', 'Vitest'],
+    ai: true,
+    repo: null,
+  },
+  {
     id: 'cityfix',
     name: 'CityFix',
     tags: ['Kotlin', 'Jetpack Compose', 'Firebase', 'Google Maps'],
-    repo: 'https://github.com/rodrigo2024134442/cityfix-android',
+    repo: null,
+  },
+  {
+    id: 'chicotada',
+    name: 'Chicotada 2026',
+    tags: ['React', 'Node.js', 'Express', 'Socket.IO'],
+    repo: null,
   },
   {
     id: 'optimization',
@@ -69,7 +84,7 @@ export const cvData = {
     ],
     skillsTitle: 'Skills',
     skills: [
-      { group: 'AI', items: ['LLM integration in apps (Qwen via Alibaba Cloud Model Studio)', 'Prompt design and grounded generation', 'AI-assisted development (Claude Code) with review and AI usage logs', 'Metaheuristics and evolutionary algorithms'] },
+      { group: 'AI', items: ['LLM integration in apps (Qwen, Claude API)', 'Photo analysis with multimodal models', 'Prompt design and grounded generation', 'AI-assisted development (Claude Code) with review and AI usage logs', 'Metaheuristics and evolutionary algorithms'] },
       { group: 'Languages', items: ['C', 'C++', 'Java', 'Kotlin', 'JavaScript', 'Python', 'SQL'] },
       { group: 'Web & Mobile', items: ['React', 'Vite', 'Jetpack Compose', 'Flutter', 'Firebase'] },
       { group: 'Practices', items: ['Scrum', 'Git, GitHub and GitLab merge requests', 'E2E tests with Playwright', 'Unit testing', 'Architecture Decision Records'] },
@@ -78,11 +93,19 @@ export const cvData = {
     projectsTitle: 'Projects',
     aiBadge: 'AI',
     repoLabel: 'Code',
-    privateRepo: 'Private school repository',
+    privateRepo: 'Code coming soon on GitHub',
     projects: {
       leafmind: {
         context: 'Software Process Management · team of 5 · 2026/27',
         text: 'AI gardening assistant that reads plant photos and generates a garden plan grounded in the user\'s space and preferences. I integrated the LLM calls, wrote end-to-end tests and was Product Owner in Sprint 3.',
+      },
+      azeitona: {
+        context: 'Personal project',
+        text: 'Personal assistant and calendar for everyday life: shared tasks, shopping lists, meal planning, workouts and calorie tracking. Uses Claude to analyse meal photos and estimate calories and macros.',
+      },
+      chicotada: {
+        context: 'Personal project',
+        text: 'Multiplayer football management game that recreates the rules of the classic Elifoot 98, worked out from the original game\'s data files.',
       },
       cityfix: {
         context: 'Mobile Architectures · team project · 2026/27',
@@ -151,7 +174,7 @@ export const cvData = {
     ],
     skillsTitle: 'Competências',
     skills: [
-      { group: 'IA', items: ['Integração de LLMs em aplicações (Qwen via Alibaba Cloud Model Studio)', 'Desenho de prompts e geração fundamentada', 'Desenvolvimento assistido por IA (Claude Code) com revisão e registo de uso', 'Meta-heurísticas e algoritmos evolutivos'] },
+      { group: 'IA', items: ['Integração de LLMs em aplicações (Qwen, Claude API)', 'Análise de fotos com modelos multimodais', 'Desenho de prompts e geração fundamentada', 'Desenvolvimento assistido por IA (Claude Code) com revisão e registo de uso', 'Meta-heurísticas e algoritmos evolutivos'] },
       { group: 'Linguagens', items: ['C', 'C++', 'Java', 'Kotlin', 'JavaScript', 'Python', 'SQL'] },
       { group: 'Web & Mobile', items: ['React', 'Vite', 'Jetpack Compose', 'Flutter', 'Firebase'] },
       { group: 'Práticas', items: ['Scrum', 'Git, GitHub e merge requests no GitLab', 'Testes E2E com Playwright', 'Testes unitários', 'Architecture Decision Records'] },
@@ -160,11 +183,19 @@ export const cvData = {
     projectsTitle: 'Projetos',
     aiBadge: 'IA',
     repoLabel: 'Código',
-    privateRepo: 'Repositório privado da escola',
+    privateRepo: 'Código em breve no GitHub',
     projects: {
       leafmind: {
         context: 'Gestão de Projeto de Software · equipa de 5 · 2026/27',
         text: 'Assistente de jardinagem com IA que lê fotos de plantas e gera um plano de jardim adaptado ao espaço e às preferências do utilizador. Integrei as chamadas ao LLM, escrevi testes end-to-end e fui Product Owner no Sprint 3.',
+      },
+      azeitona: {
+        context: 'Projeto pessoal',
+        text: 'Assistente pessoal e calendário para o dia a dia: tarefas partilhadas, lista de compras, planeamento de refeições, treinos e contagem de calorias. Usa o Claude para analisar fotos de refeições e estimar calorias e macronutrientes.',
+      },
+      chicotada: {
+        context: 'Projeto pessoal',
+        text: 'Jogo de gestão de futebol multijogador que recria as regras do clássico Elifoot 98, estudadas a partir dos ficheiros de dados do jogo original.',
       },
       cityfix: {
         context: 'Arquiteturas Móveis · projeto de grupo · 2026/27',

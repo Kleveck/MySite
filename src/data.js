@@ -38,6 +38,12 @@ const projects = [
     repo: 'https://github.com/Kleveck/Chicotada2026',
   },
   {
+    id: 'deepsea',
+    name: 'Deep Sea Mining',
+    tags: ['Java', 'JavaFX', 'State pattern', 'JUnit'],
+    repo: 'https://github.com/Kleveck/DeepSeaMining',
+  },
+  {
     id: 'optimization',
     name: 'OptimizationAI',
     tags: ['C', 'Metaheuristics', 'Evolutionary algorithms'],
@@ -110,6 +116,10 @@ export const cvData = {
       cityfix: {
         context: 'Mobile Architectures · team project · 2026/27',
         text: 'Android app where citizens report urban issues and municipal operators track them to resolution: maps, push notifications, geofencing and Cloud Functions.',
+      },
+      deepsea: {
+        context: 'Advanced Programming · team project · 2025/26',
+        text: 'Turn-based strategy game: sail a mining ship and send drones to the seabed to recover artifacts. Built around a state machine, with a facade over the model, saved games and unit tests.',
       },
       optimization: {
         context: 'Introduction to AI',
@@ -200,6 +210,10 @@ export const cvData = {
       cityfix: {
         context: 'Arquiteturas Móveis · projeto de grupo · 2026/27',
         text: 'App Android onde os cidadãos reportam problemas urbanos e os operadores municipais os acompanham até à resolução: mapas, notificações push, geofencing e Cloud Functions.',
+      },
+      deepsea: {
+        context: 'Programação Avançada · projeto de grupo · 2025/26',
+        text: 'Jogo de estratégia por turnos: navega um navio de mineração e envia drones ao fundo do mar para recuperar artefactos. Assente numa máquina de estados, com uma fachada sobre o modelo, jogos gravados e testes unitários.',
       },
       optimization: {
         context: 'Introdução à Inteligência Artificial',

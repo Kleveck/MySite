@@ -68,7 +68,7 @@ a:hover { text-decoration: underline; }
 .hero-intro { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 28px; }
 /* Portrait card: the whole photo is shown (no crop), framed like a poster */
 .avatar {
-  width: 180px; height: auto; aspect-ratio: 372 / 437; object-fit: contain;
+  width: 180px; height: auto; aspect-ratio: 600 / 705; object-fit: contain;
   border-radius: 18px; border: 3px solid var(--accent);
   box-shadow: 10px 10px 0 var(--accent-2);
   flex-shrink: 0;

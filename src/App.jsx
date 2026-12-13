@@ -64,7 +64,7 @@ export default function App() {
 
       <header id="top" className="hero">
         <div className="hero-intro">
-          <img src="/images/Foto.png" alt="Marco Marcelo" className="avatar" />
+          <img src="/images/Foto.jpg" alt="Marco Marcelo" className="avatar" width="600" height="705" />
           <div>
             <h1>Marco <span className="accent">Marcelo</span></h1>
             <p className="role">{t.role}</p>

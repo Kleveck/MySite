@@ -22,18 +22,25 @@ function Section({ id, title, children }) {
   );
 }
 
+// English by default; only a language the visitor picked with the switch is remembered.
+// (The key changed from 'lang', which also stored the automatic browser-based choice.)
+const LANG_KEY = 'langChoice';
+
 function initialLang() {
-  const saved = localStorage.getItem('lang');
-  if (saved === 'en' || saved === 'pt') return saved;
-  return navigator.language?.toLowerCase().startsWith('pt') ? 'pt' : 'en';
+  const saved = localStorage.getItem(LANG_KEY);
+  return saved === 'pt' ? 'pt' : 'en';
 }
 
 export default function App() {
   const [lang, setLang] = useState(initialLang);
   const t = cvData[lang];
 
+  const chooseLang = (l) => {
+    setLang(l);
+    localStorage.setItem(LANG_KEY, l);
+  };
+
   useEffect(() => {
-    localStorage.setItem('lang', lang);
     document.documentElement.lang = lang === 'pt' ? 'pt-PT' : 'en';
   }, [lang]);
 
@@ -48,7 +55,7 @@ export default function App() {
         </div>
         <div className="lang-switch" role="group" aria-label="Language">
           {['en', 'pt'].map((l) => (
-            <button key={l} className={lang === l ? 'active' : ''} onClick={() => setLang(l)} aria-pressed={lang === l}>
+            <button key={l} className={lang === l ? 'active' : ''} onClick={() => chooseLang(l)} aria-pressed={lang === l}>
               {l.toUpperCase()}
             </button>
           ))}

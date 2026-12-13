@@ -5,7 +5,7 @@ export const links = {
   email: 'marco_marcelo_09@hotmail.com',
   github: 'https://github.com/Kleveck',
   linkedin: '', // e.g. 'https://www.linkedin.com/in/...' (left empty = hidden)
-  cv: '', // e.g. '/Marco_Marcelo_CV.pdf' placed in /public (left empty = hidden)
+  cv: '/Marco_Marcelo_CV.pdf', // PDF in /public (empty = hidden)
 };
 
 // Only links to github.com/Kleveck. Leave repo as null until the project is copied there;
